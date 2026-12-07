@@ -89,11 +89,11 @@ the experimental analysis section.
 
 ## Use of AI assistance
 
-I used an AI coding assistant as a support tool while organising the
+I used Chat GPT as a support tool while organising the
 notebook, drafting parts of the Python implementation, and clarifying
 some of the mathematical concepts. I reviewed the generated material and
 ran the notebook to check the calculations and outputs. The
-implementation and results should be understood by me, and I am
+implementation and results is understood by me, and I am
 responsible for explaining the code, equations, and observations during
 evaluation.
 
