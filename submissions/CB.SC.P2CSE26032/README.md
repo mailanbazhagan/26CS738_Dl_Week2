@@ -3,7 +3,7 @@
 **Course:** 26CS738 -- Deep Learning\
 **Programme:** M.Tech. Computer Science and Engineering\
 **Student:** Yuvraj Singh\
-**Roll Number:** \[Enter your university roll number\]
+**Roll Number:** CB.SC.P2CSE26032
 
 ## About this lab
 
