@@ -1,0 +1,95 @@
+# Lab 02 – Understanding Learning Through Mathematical Models
+
+**Course:** 26CS738 – Deep Learning  
+**Programme:** M.Tech. Computer Science and Engineering  
+**Laboratory:** Week 2 – Understanding Learning Through Mathematical Models  
+**Notebook:** `Lab_02.ipynb`
+
+## Aim
+Explore how a simple linear model learns from data. The notebook identifies input features, target values, model parameters, and predictions; investigates the model `ŷ = wx + b`; calculates residuals and Mean Squared Error (MSE); visualises loss as weights and bias change; and demonstrates the intuition behind gradient descent and an artificial neuron.
+
+## Learning outcomes
+- Identify input features, target values, model parameters, and predictions.
+- Work with the linear model `ŷ = wx + b`.
+- Investigate how weights and bias influence predictions.
+- Calculate residuals and Mean Squared Error (MSE).
+- Visualise loss as a function of model parameters.
+- Explain parameter optimisation and gradient descent.
+- Relate a weighted-sum model to the mathematical foundation of an artificial neuron.
+
+## Repository structure
+
+```text
+26CS738_Dl_Week2/
+└── submissions/
+    └── CB.SC.P2CSE26025
+        ├── Lab_02.ipynb
+        └── README.md
+```
+
+## Requirements
+Python 3.9 or later is recommended.
+
+```bash
+pip install numpy pandas matplotlib
+```
+
+## Run the notebook
+1. Open `Lab_02.ipynb` in Jupyter Notebook, JupyterLab, or Google Colab.
+2. Install the dependencies listed above if needed.
+3. Run all cells from top to bottom.
+4. Inspect the prediction table, residuals, MSE, loss visualisations, and gradient-descent output.
+5. Complete the reflection prompts with your own observations.
+
+## Dataset and assumptions
+The notebook uses a small, clearly documented illustrative one-feature dataset. It is generated inside the notebook so that the experiment is reproducible and does not depend on an external file. The supplied Week 2 overview does not include the detailed task-specific dataset or exact numerical requirements from `LAB_INSTRUCTIONS.pdf`; replace the illustrative data if your instructor's full handout specifies a different dataset.
+
+## Mathematical model
+
+\[
+\hat{y}=wx+b
+\]
+
+For each observation, the residual is:
+
+\[
+e_i=y_i-\hat{y}_i
+\]
+
+The Mean Squared Error is:
+
+\[
+MSE=\frac{1}{n}\sum_{i=1}^{n}(y_i-\hat{y}_i)^2
+\]
+
+The notebook uses batch gradient descent to update the parameters:
+
+\[
+w \leftarrow w-\alpha\frac{\partial MSE}{\partial w},
+\qquad
+b \leftarrow b-\alpha\frac{\partial MSE}{\partial b}
+\]
+
+## Student details
+- **Name:** [Your Name]
+- **Roll number:** [Your Roll Number]
+
+## AI assistance disclosure
+AI assistance was used to help structure the notebook and draft implementation examples. The student must run, validate, understand, and independently explain the code, calculations, plots, and conclusions before submission.
+
+## Submission workflow
+Follow the instructor's Fork-and-Pull-Request workflow:
+1. Fork the instructor repository: https://github.com/mailanbazhagan/26CS738_Dl_Week2
+2. Clone your fork.
+3. Create `submissions/<YOUR_ROLL_NUMBER>/`.
+4. Add `Lab_02.ipynb` and this `README.md`.
+5. Run the notebook and ensure outputs are visible.
+6. Commit and push your work to your fork.
+7. Create a pull request titled:
+
+`ROLL_NUMBER – Lab 02 – Understanding Learning Through Mathematical Models`
+
+8. Complete the pull-request template and respond to review comments.
+
+A submission is complete only after the instructor reviews and accepts the pull request.
+
